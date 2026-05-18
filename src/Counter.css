@@ -1,0 +1,82 @@
+/* Counter.css */
+
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    position: relative;
+    background: linear-gradient(135deg,#000000,#1b1b1b);
+    font-family: Arial, sans-serif;
+}
+
+/* Counter Number */
+h1{
+    font-size: 180px;
+    color: white;
+    min-width: 220px;
+    text-align: center;
+    background-color: #111;
+    padding: 20px 40px;
+    border-radius: 25px;
+    border: 3px solid #00ff99;
+    box-shadow: 0px 0px 25px rgba(0,255,153,0.5);
+}
+
+/* Plus & Minus Buttons */
+h2{
+    height: 90px;
+    width: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    color: #00ff99;
+    background-color: #0a0a0a;
+    border: 2px solid #00ff99;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    user-select: none;
+    box-shadow: 0px 0px 15px rgba(0,255,153,0.4);
+}
+
+/* Hover Effect */
+h2:hover{
+    transform: scale(1.1);
+    background-color: #111;
+    box-shadow: 0px 0px 25px rgba(0,255,153,0.8);
+}
+
+/* Click Effect */
+h2:active{
+    transform: scale(0.9);
+}
+
+/* Reset Button */
+button{
+    position: absolute;
+    bottom: 60px;
+    padding: 12px 35px;
+    font-size: 22px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    background-color: #ff4444;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0px 4px 12px rgba(255,68,68,0.4);
+}
+
+/* Reset Hover */
+button:hover{
+    background-color: #e60000;
+    transform: translateY(-3px);
+}
+
+/* Reset Click */
+button:active{
+    transform: scale(0.95);
+}
